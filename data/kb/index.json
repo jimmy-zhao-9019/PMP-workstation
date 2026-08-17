@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-08-16T11:35:38.645Z",
+  "model": "bge-m3:latest",
+  "dim": 1024,
+  "count": 1346,
+  "bySource": {
+    "graph": 93,
+    "obsidian": 33,
+    "material": 1220
+  }
+}

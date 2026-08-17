@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.pmp.next</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>zsh</string>
+    <string>-lc</string>
+    <string>/Users/zyj/Workbuddy/working/pmp-workstation/scripts/prod.sh</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/zyj/Workbuddy/working/pmp-workstation</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/zyj/.workbuddy/binaries/node/versions/22.22.2/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Users/zyj/Workbuddy/working/pmp-workstation/.next/next.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/zyj/Workbuddy/working/pmp-workstation/.next/next.err</string>
+</dict>
+</plist>
